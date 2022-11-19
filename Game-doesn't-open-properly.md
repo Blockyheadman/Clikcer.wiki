@@ -1,3 +1,4 @@
+## Introduction on the Issue
 As of version 0.2.0, save files were introduced. Bugs in that version caused save files to break when resetting or adjusting settings. Although that's been fixed in 0.2.1, it can still possibly break in future versions, or you already have a broken save file. This will help you fix broken save files based on your system.
 
 ## Fix for X11/Linux
