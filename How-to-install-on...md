@@ -11,5 +11,8 @@ For Clikcer PC/Clikcer VR[^2]
 1. Get the *x86_64* file from the releases tab.
 2. Run and play!
 
-[^1]: If you're gonna use the VR version, please do have a headset plugged in and ready to use before starting the file
-[^2]: The VR version at the time of writing this isn't released on this platform and might be added in the future.
+***
+
+### Notes:
+1: If you're gonna use the VR version, please do have a headset plugged in and ready to use before starting the file
+2: The VR version at the time of writing this isn't released on this platform and might be added in the future.
