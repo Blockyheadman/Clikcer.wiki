@@ -41,7 +41,7 @@ Because there will (possibly) be multiple ways for the game to be released in th
 
 ### ADB Command-Line Tools
 1. Turn on [Developer mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/) on your headset if you haven't already. Follow all the steps.
-2. Grab your system version of Android SDK Platform Tools
+2. Grab your system version of [Android SDK Platform Tools](https://developer.android.com/studio/releases/platform-tools#downloads)
 3. Unzip it and you'll find a folder name `platform-tools`. No need to change the contents in the folder, just save it to your desktop or another place you can access it for later.
 4. Open a command line in that folder. (you can open a new command line and use `cd /Desktop/platform-tools` or something similar to go to the directory for platform tools)
 5. Once you're in the folder, be sure to take the Clikcer VR apk file and move it into the `platform-tools` folder. You can also make a folder in the `platform-tools` folder called `apps` or something similar to move the apk into.
