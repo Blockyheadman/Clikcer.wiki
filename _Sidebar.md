@@ -3,3 +3,6 @@
 
 ### Game Bugs/Fixes
 [Game Not Loading Properly](https://github.com/Blockyheadman/Clikcer/wiki/Game-doesn't-open-properly)
+
+### Installation Guide
+[Installation Guide](https://github.com/Blockyheadman/Clikcer/wiki/How-to-install-on..)
