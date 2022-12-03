@@ -29,6 +29,7 @@ Because there will (possibly) be multiple ways for the game to be released in th
 
 1. Download the ClikcerVR apk from a ClikcerVR release in this repo
 2. Use one of the methods below for installing it to the headset
+
 ### (Recomended) SideQuest
 1. Turn on [Developer mode](https://developer.oculus.com/documentation/native/android/mobile-device-setup/) on your headset if you haven't already. Follow all the steps.
 2. Install [SideQuest](https://sidequestvr.com/setup-howto) (Install the Advanced version)
