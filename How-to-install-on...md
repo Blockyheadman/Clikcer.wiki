@@ -54,7 +54,7 @@ Because there will (possibly) be multiple ways for the game to be released in th
 
 ***
 
-### Notes:
+## Notes
 1: If you're gonna use the VR version, please do have a headset plugged in and ready to use before starting the file
 
 2: The VR version at the time of writing this isn't released on this platform and might be added in the future.
