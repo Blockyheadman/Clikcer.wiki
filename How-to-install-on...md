@@ -25,7 +25,7 @@ For Clikcer Mobile
 4. Run and play!
 
 ## How to install on Meta Quest 1/2/Pro <sup>[2](https://github.com/Blockyheadman/Clikcer/wiki/How-to-install-on..#notes)</sup>
-Because there will (possibly) be multiple ways for the game to be released in the future, there will more than likely be multiple ways on installing the game. As of right now, there won't be so there is only one way of installing it.
+**Because there will (possibly) be multiple ways for the game to be released in the future, there will more than likely be multiple ways on installing the game. As of right now, there won't be so there is only one way of installing it.**
 
 1. Download the ClikcerVR apk from a ClikcerVR release in this repo
 2. Use one of the methods below for installing it to the headset
